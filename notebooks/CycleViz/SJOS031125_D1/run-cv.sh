@@ -13,5 +13,5 @@ CYCLE=2
 
 $CV_SRC/CycleViz.py --cycles_file $CYCLES --cycle $CYCLE --graph $GRAPH \
         --ref GRCh38 --figure_size_style small --outname $SAMPLE \
-	--gene_highlight_list NTN1
+	--gene_highlight_list NTN1 DDIT3 GLI1 GAS7
 

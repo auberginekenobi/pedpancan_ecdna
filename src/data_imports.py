@@ -752,7 +752,7 @@ def generate_amplicon_table(biosamples_tbl=None,
 
 def generate_gene_table(biosamples_tbl=None,
                         path='../../data/source/AmpliconClassifier/pedpancan_gene_list.tsv',
-                        oncogene_blacklist_file='../../data/oncogenes/oncogene_blacklist.txt'):
+                        oncogene_list_file='../../data/oncogenes/oncogene_list.txt'):
     # get biosample table if it wasn't provided
     if biosamples_tbl is None:
         biosamples_tbl = generate_biosample_table()
@@ -763,10 +763,10 @@ def generate_gene_table(biosamples_tbl=None,
     dups = df[df.duplicated(subset=['sample_name','amplicon_number','gene','truncated','feature'],keep=False)]
     if len(dups) > 0:
         warnings.warn(f'Duplicate gene table entries detected: \n {dups.to_string()}')
-    # Edit oncogene annotations using the blacklist (see check-oncogenes.ipynb)
-    with open(oncogene_blacklist_file, "r") as f:
-        blacklist = set(line.strip() for line in f)
-    df.loc[df['gene'].isin(blacklist),'is_canonical_oncogene'] = False
+    # Replace AC oncogene annotations with ONGene and COSMIC CGC oncogenes (see check-oncogenes.ipynb)
+    with open(oncogene_list_file, "r") as f:
+        oncogenes = set(line.strip() for line in f)
+    df['is_canonical_oncogene'] = df['gene'].isin(oncogenes)
     return df.reset_index(drop=True)
 
 ###########################################
