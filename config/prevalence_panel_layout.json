@@ -1,0 +1,150 @@
+{
+  "description": "Prevalence panel layouts, from the hand-made manuscript/figures/main/fig3_prevalence.svg. Panels are keyed by name (also used in output filenames); letter is the panel letter drawn at letter_xy (omit or null for none). Lengths in mm from the top left of each panel, y down (as in Inkscape). Ring keys are tumor types (HGG) or subtypes (EPN.MYCN); label is the side of the ring the label goes on; line runs from the ring to the anatomy.",
+  "label_gap": 0.75,
+  "panels": {
+    "brain": {
+      "letter": "a",
+      "size": [82.6, 57.9],
+      "letter_xy": [0.5, 2.3],
+      "silhouette": "assets/brain.svg",
+      "silhouette_xy": [28.9, 12.74],
+      "rings": {
+        "HGG": {
+          "center": [24.63, 6.25],
+          "label": "left",
+          "line": [[28.92, 6.25], [31.42, 6.25], [39.57, 16.79]]
+        },
+        "LGG": {
+          "center": [24.63, 15.9],
+          "label": "left",
+          "line": [[28.92, 15.9], [31.42, 15.9], [34.42, 21.45]]
+        },
+        "GNT": {
+          "center": [24.63, 25.37],
+          "label": "left",
+          "line": [[28.92, 25.37], [37.98, 25.37]]
+        },
+        "CPG": {
+          "center": [24.63, 34.82],
+          "label": "left",
+          "line": [[28.92, 34.82], [31.42, 34.82], [41.91, 26.33]]
+        },
+        "ATRT": {
+          "center": [24.63, 44.29],
+          "label": "left",
+          "line": [[28.92, 44.29], [34.1, 44.29], [44.18, 32.3]]
+        },
+        "EMBT": {
+          "center": [50.01, 53.11],
+          "label": "left"
+        },
+        "ETMR": {
+          "center": [59.46, 7.84],
+          "label": "right",
+          "line": [[55.14, 7.84], [52.64, 7.84], [43.36, 18.2]]
+        },
+        "CPT": {
+          "center": [59.46, 17.49],
+          "label": "right",
+          "line": [[55.14, 17.49], [52.64, 17.49], [45.4, 23.78]]
+        },
+        "PINT": {
+          "center": [59.46, 26.95],
+          "label": "right",
+          "line": [[55.14, 26.95], [46.11, 26.95]]
+        },
+        "MBL": {
+          "center": [59.46, 36.41],
+          "label": "right",
+          "line": [[55.14, 36.41], [52.64, 36.41], [49.64, 31.25]]
+        },
+        "EPN": {
+          "center": [59.46, 45.87],
+          "label": "right",
+          "line": [[55.14, 45.87], [52.64, 45.87], [43.63, 29.92]]
+        },
+        "EPN.MYCN": {
+          "center": [61.07, 53.14],
+          "label": "right",
+          "line": [[58.85, 53.11], [57.68, 53.11], [57.68, 48.98]]
+        }
+      }
+    },
+    "child": {
+      "letter": "b",
+      "size": [74.7, 87.1],
+      "letter_xy": [0.5, 3.4],
+      "silhouette": "assets/child.svg",
+      "silhouette_xy": [26.45, 0.03],
+      "rings": {
+        "MEL": {
+          "center": [22.09, 14.09],
+          "label": "left",
+          "line": [[26.38, 14.09], [28.88, 14.09], [31.88, 18.02]]
+        },
+        "PNST": {
+          "center": [22.09, 23.58],
+          "label": "left",
+          "line": [[26.38, 23.58], [35.84, 23.59]]
+        },
+        "LIV": {
+          "center": [22.09, 34.78],
+          "label": "left",
+          "line": [[26.38, 34.78], [33.91, 34.78]]
+        },
+        "NBL": {
+          "center": [22.09, 45.16],
+          "label": "left",
+          "line": [[26.38, 45.16], [28.88, 45.16], [33.91, 38.7]]
+        },
+        "EWS": {
+          "center": [22.09, 53.86],
+          "label": "left",
+          "line": [[26.38, 53.86], [28.88, 53.86], [33.91, 52.24]]
+        },
+        "RBL": {
+          "center": [53.79, 12.07],
+          "label": "right",
+          "line": [[49.47, 12.07], [46.97, 12.07], [39.68, 8.37]]
+        },
+        "RMS": {
+          "center": [53.79, 22.72],
+          "label": "right",
+          "line": [[49.47, 22.72], [46.97, 22.72], [37.0, 30.5]]
+        },
+        "ACC": {
+          "center": [53.79, 33.5],
+          "label": "right",
+          "line": [[49.47, 33.5], [46.97, 33.5], [40.94, 36.96]]
+        },
+        "WT": {
+          "center": [53.79, 45.58],
+          "label": "right",
+          "line": [[49.47, 45.58], [46.97, 45.58], [40.97, 38.79]]
+        },
+        "GCT": {
+          "center": [53.79, 55.93],
+          "label": "right",
+          "line": [[49.53, 55.94], [47.03, 55.94], [37.79, 40.93]]
+        },
+        "OS": {
+          "center": [53.79, 66.85],
+          "label": "right",
+          "line": [[49.47, 66.85], [46.97, 66.85], [41.82, 63.07]]
+        },
+        "BENG": {
+          "center": [19.74, 82.83],
+          "label": "left"
+        },
+        "SARC": {
+          "center": [43.17, 82.82],
+          "label": "left"
+        },
+        "MST": {
+          "center": [72.13, 82.82],
+          "label": "left"
+        }
+      }
+    }
+  }
+}
