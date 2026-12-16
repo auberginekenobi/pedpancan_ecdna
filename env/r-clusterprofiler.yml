@@ -1,0 +1,20 @@
+name: r-clusterprofiler
+
+dependencies:
+  - bioconductor-clusterprofiler
+  - r-forcats
+    # jupyter
+  - r-irkernel
+  - jupyter_client
+
+# Install this environment from file using
+
+# NAME=r-clusterprofiler;
+# CONDA_SUBDIR=osx-64 conda env create -f ${NAME}.yml
+
+# Link this env to jupyter using
+# conda activate $NAME; Rscript -e "IRkernel::installspec(name = '${NAME}', displayname = '${NAME}')"; conda deactivate
+
+# Use osx-64 for all other package installations:
+# softwareupdate --install-rosetta --agree-to-license
+# conda config --env --set subdir osx-64
